@@ -5,8 +5,8 @@ source-linked case file for the cobalt value chain under the DRC ARECOMS quota r
 92 signals (data as of 29 January 2026), six KPIs, a four-stage scenario ladder, and a
 backtest of price action against breaking points.
 
-Visiting `/` shows a scripted product demo; the dashboard lives at `/#dashboard` (or any
-tab hash: `#overview`, `#signals`, `#scenarios`, `#backtest`).
+The dashboard is the default at `/` (tabs via hash: `#overview`, `#signals`,
+`#scenarios`, `#backtest`). A scripted product demo is available at `/#demo`.
 
 ## Stack
 

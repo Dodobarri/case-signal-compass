@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { isDashboardHash, STATUS_LABEL, tabFromHash, tabTitle } from "./tabHash";
+import {
+  DEMO_HASH,
+  isDashboardHash,
+  isDemoLocation,
+  STATUS_LABEL,
+  tabFromHash,
+  tabTitle,
+} from "./tabHash";
 
 describe("tab hash", () => {
   it("maps each tab hash to its tab", () => {
@@ -21,5 +28,12 @@ describe("tab hash", () => {
   });
   it("labels status colours", () => {
     expect(STATUS_LABEL).toEqual({ green: "Normal", yellow: "Elevated", red: "Critical" });
+  });
+  it("shows the presentation only for #demo", () => {
+    expect(DEMO_HASH).toBe("#demo");
+    expect(isDemoLocation("#demo")).toBe(true);
+    expect(isDemoLocation("")).toBe(false);
+    expect(isDemoLocation("#dashboard")).toBe(false);
+    expect(isDemoLocation("#Demo")).toBe(false);
   });
 });

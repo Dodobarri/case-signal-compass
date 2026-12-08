@@ -12,27 +12,31 @@ afterEach(() => {
 });
 
 describe("presentation entry selection", () => {
-  it("renders the dashboard for exactly #dashboard", () => {
-    window.history.replaceState(null, "", "/#dashboard");
-    render(
-      <PresentationEntry>
-        <div data-testid="dashboard" />
-      </PresentationEntry>,
-    );
-    expect(screen.queryByTestId("dashboard")).not.toBeNull();
-    expect(screen.queryByTestId("presentation")).toBeNull();
-  });
-
-  it("renders the presentation for other hashes and no hash", () => {
-    for (const hash of ["", "#Dashboard", "#dashboard-extra", "#analyst-window", "#Signals"]) {
+  it("renders the dashboard by default and for tab hashes", () => {
+    for (const hash of ["", "#dashboard", "#signals", "#backtest", "#analyst-window", "#Signals"]) {
       window.history.replaceState(null, "", `/${hash}`);
       render(
         <PresentationEntry>
           <div data-testid="dashboard" />
         </PresentationEntry>,
       );
-      expect(screen.queryByTestId("presentation")).not.toBeNull();
-      expect(screen.queryByTestId("dashboard")).toBeNull();
+      expect(screen.queryByTestId("dashboard")).not.toBeNull();
+      expect(screen.queryByTestId("presentation")).toBeNull();
+      cleanup();
+    }
+  });
+
+  it("renders the presentation only for exactly #demo", () => {
+    for (const hash of ["#demo", "#Demo", "#demo-extra"]) {
+      window.history.replaceState(null, "", `/${hash}`);
+      render(
+        <PresentationEntry>
+          <div data-testid="dashboard" />
+        </PresentationEntry>,
+      );
+      const expectedDemo = hash === "#demo";
+      expect(screen.queryByTestId("presentation") !== null).toBe(expectedDemo);
+      expect(screen.queryByTestId("dashboard") !== null).toBe(!expectedDemo);
       cleanup();
     }
   });
@@ -43,16 +47,18 @@ describe("presentation entry selection", () => {
         <div data-testid="dashboard" />
       </PresentationEntry>,
     );
-    act(() => {
-      window.history.replaceState(null, "", "/#dashboard");
-      window.dispatchEvent(new HashChangeEvent("hashchange"));
-    });
     expect(screen.queryByTestId("dashboard")).not.toBeNull();
     act(() => {
-      window.history.replaceState(null, "", "/");
+      window.history.replaceState(null, "", "/#demo");
       window.dispatchEvent(new HashChangeEvent("hashchange"));
     });
     expect(screen.queryByTestId("presentation")).not.toBeNull();
     expect(screen.queryByTestId("dashboard")).toBeNull();
+    act(() => {
+      window.history.replaceState(null, "", "/#signals");
+      window.dispatchEvent(new HashChangeEvent("hashchange"));
+    });
+    expect(screen.queryByTestId("dashboard")).not.toBeNull();
+    expect(screen.queryByTestId("presentation")).toBeNull();
   });
 });

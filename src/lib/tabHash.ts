@@ -7,7 +7,10 @@ export const TABS = [
 
 export type TabValue = (typeof TABS)[number]["value"];
 
-/** Tab for a URL hash; #dashboard (the presentation entry) opens the overview. */
+/** Hash that opens the scripted presentation instead of the dashboard. */
+export const DEMO_HASH = "#demo";
+
+/** Tab for a URL hash; #dashboard opens the overview tab. */
 export function tabFromHash(hash: string): TabValue | null {
   if (hash === "#dashboard") return "overview";
   if (hash === "#scenarios-logic") return "scenarios";
@@ -33,4 +36,9 @@ export function tabFromLocation(hash: string, search: string): TabValue | null {
 
 export function isDashboardLocation(hash: string, search: string): boolean {
   return tabFromLocation(hash, search) !== null;
+}
+
+/** True when the hash should show the scripted presentation instead of the dashboard. */
+export function isDemoLocation(hash: string): boolean {
+  return hash === DEMO_HASH;
 }

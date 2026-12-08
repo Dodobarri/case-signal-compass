@@ -1,3 +1,3 @@
 - The finale portals a full-screen map, then the shell renders the PresentationEntry children (the native dashboard) in its own wrapper; no iframes, so the dashboard tree stays the same as #dashboard.
 - Keep presentation components and scoped styles in this directory without importing dashboard data; the frozen dashboard must remain independently unchanged.
-- Select the existing dashboard only for a dashboard tab location (#dashboard, a tab hash or ?tab=) after hydration and on hashchange or popstate; this preserves browser-safe SSR and the original ProductShell/Outlet subtree.
+- The dashboard is the default at / and for every tab location (#dashboard, a tab hash or ?tab=); the presentation shows only for #demo, selected after hydration and on hashchange or popstate; this preserves browser-safe SSR and the original ProductShell/Outlet subtree.
