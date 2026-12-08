@@ -1,0 +1,187 @@
+.corridor-presentation {
+  background: var(--background);
+  color: var(--foreground);
+  letter-spacing: 0;
+}
+.corridor-presentation .presentation-width {
+  width: min(100% - 3rem, 74rem);
+  margin-inline: auto;
+}
+.corridor-presentation .presentation-header {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+.corridor-presentation .presentation-wordmark {
+  color: var(--brand-cobalt);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+.corridor-presentation .presentation-hero {
+  padding-block: 72px 64px;
+}
+.corridor-presentation .presentation-hero h1 {
+  max-width: 1040px;
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 700; letter-spacing: -0.02em;
+  line-height: 1.16;
+  overflow-wrap: break-word;
+}
+.corridor-presentation .presentation-section {
+  border-top: 1px solid var(--border);
+  padding-block: 44px 48px;
+}
+.corridor-presentation .presentation-section h2 {
+  margin-bottom: 28px;
+  font-size: 24px;
+  font-weight: 500;
+}
+.corridor-presentation .ontology-flow {
+  display: grid;
+  grid-template-columns: 1.1fr auto 0.75fr auto 1fr auto 0.7fr auto 1.2fr;
+  align-items: stretch;
+  gap: 10px;
+}
+.corridor-presentation .ontology-step {
+  border-top: 2px solid var(--border);
+  padding-block: 20px 8px;
+  min-width: 0;
+}
+.corridor-presentation .ontology-step:first-child {
+  border-color: var(--brand-cobalt);
+}
+.corridor-presentation .ontology-step h3 {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+.corridor-presentation .ontology-step p {
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: break-word;
+}
+.corridor-presentation .ontology-arrow {
+  color: var(--muted-foreground);
+  width: 16px;
+  margin-top: 24px;
+}
+.corridor-presentation .taxonomy-grid,
+.corridor-presentation .case-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.corridor-presentation .taxonomy-column {
+  border-left: 1px solid var(--border);
+  padding-left: 20px;
+}
+.corridor-presentation .taxonomy-column h3 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+.corridor-presentation .taxonomy-column li {
+  font-size: 14px;
+  line-height: 1.65;
+  margin-top: 8px;
+}
+.corridor-presentation .case-card {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  min-height: 172px;
+  padding: 24px;
+}
+.corridor-presentation .case-card h3 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-top: 20px;
+}
+.corridor-presentation .case-card p {
+  font-size: 12px;
+  color: var(--muted-foreground);
+  line-height: 1.7;
+  margin-top: 12px;
+}
+.corridor-presentation .live-case {
+  border-color: var(--brand-cobalt);
+}
+.corridor-presentation .analyst-window {
+  margin-top: 40px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--background);
+}
+.corridor-presentation .analyst-window:focus-visible {
+  outline: 2px solid var(--brand-cobalt);
+  outline-offset: 3px;
+}
+.corridor-presentation .analyst-topbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 52px;
+  padding: 12px 20px;
+  background: var(--muted);
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+.corridor-presentation .analyst-dots { display: flex; gap: 7px; flex-shrink: 0; }
+.corridor-presentation .analyst-dots span { width: 8px; height: 8px; border-radius: 50%; background: var(--muted-foreground); }
+.corridor-presentation .analyst-body { min-height: 340px; padding: 28px 24px; }
+.corridor-presentation .analyst-assistant {
+  width: fit-content;
+  max-width: 100%;
+  padding: 14px 18px;
+  border-radius: 6px;
+  background: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.corridor-presentation .analyst-input { margin-top: 24px; }
+.corridor-presentation .analyst-message {
+  margin-bottom: 24px;
+  padding-left: 16px;
+  border-left: 2px solid var(--brand-cobalt);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.corridor-presentation .analyst-cursor { color: var(--brand-cobalt); }
+.corridor-presentation .analyst-checklist { display: grid; gap: 16px; margin-top: 28px; }
+.corridor-presentation .analyst-checklist li { display: flex; align-items: center; gap: 12px; font-size: 14px; line-height: 1.6; }
+.corridor-presentation .analyst-checklist svg,
+.corridor-presentation .analyst-pending { width: 18px; height: 18px; flex-shrink: 0; }
+.corridor-presentation .analyst-check { color: var(--status-green); }
+.corridor-presentation .analyst-spinner { color: var(--brand-cobalt); animation: analyst-spin 1s linear infinite; }
+.corridor-presentation .analyst-pending { border: 1px solid var(--border); border-radius: 50%; }
+.corridor-presentation .analyst-map { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted-foreground); font-family: var(--font-mono); font-size: 14px; }
+@keyframes analyst-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .corridor-presentation .analyst-spinner { animation: none; }
+}
+@media (max-width: 540px) {
+  .corridor-presentation .analyst-topbar { gap: 12px; padding-inline: 14px; font-size: 12px; }
+  .corridor-presentation .analyst-body { padding: 20px 16px; }
+}
+@media (max-width: 900px) {
+  .corridor-presentation .presentation-hero h1 { font-size: 42px; }
+  .corridor-presentation .ontology-flow { grid-template-columns: 1fr; gap: 0; }
+  .corridor-presentation .ontology-arrow { transform: rotate(90deg); margin-block: 8px; }
+  .corridor-presentation .taxonomy-grid,
+  .corridor-presentation .case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .corridor-presentation .presentation-hero { padding-block: 40px; }
+  .corridor-presentation .presentation-hero h1 { font-size: 32px; }
+  .corridor-presentation .taxonomy-grid,
+  .corridor-presentation .case-grid { grid-template-columns: 1fr; }
+}

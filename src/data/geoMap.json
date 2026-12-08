@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    { "id": "kolwezi", "label": "Kolwezi, Lualaba (mine)", "stage": "Mine", "key": "DRC", "pools": ["DRC hydroxide"], "lat": -10.717, "lon": 25.470 },
+    { "id": "kasumbalesa", "label": "Kasumbalesa border crossing", "stage": "Corridor", "key": "DRC-ZA-Durban", "pools": ["DRC hydroxide"], "lat": -12.310, "lon": 27.820 },
+    { "id": "durban", "label": "Durban port (corridor)", "stage": "Corridor", "key": "DRC-ZA-Durban", "pools": ["DRC hydroxide"], "lat": -29.859, "lon": 31.022 },
+    { "id": "huayou", "label": "Huayou Cobalt, Tongxiang (refiner)", "stage": "Refiner", "key": "China", "pools": ["DRC hydroxide"], "lat": 30.630, "lon": 120.550 },
+    { "id": "gem", "label": "GEM Co., Jingmen (refiner)", "stage": "Refiner", "key": "China", "pools": ["DRC hydroxide"], "lat": 31.035, "lon": 112.199 },
+    { "id": "jinchuan", "label": "Jinchuan Group, Jinchang (refiner)", "stage": "Refiner", "key": "China", "pools": ["DRC hydroxide"], "lat": 38.519, "lon": 102.188 },
+    { "id": "morowali", "label": "Morowali / IMIP (HPAL)", "stage": "Mine", "key": "Indonesia", "pools": ["Indonesian MHP"], "lat": -2.750, "lon": 122.220 },
+    { "id": "weda_bay", "label": "Weda Bay / IWIP (HPAL)", "stage": "Mine", "key": "Indonesia", "pools": ["Indonesian MHP"], "lat": 0.630, "lon": 127.870 },
+    { "id": "obi", "label": "Obi Island hydromet (refiner)", "stage": "Refiner", "key": "Indonesia", "pools": ["Indonesian MHP"], "lat": -1.450, "lon": 127.800 },
+    { "id": "dieuze", "label": "Dieuze, France (shredding site)", "stage": "Mine", "key": "EU", "pools": ["Recycled units"], "lat": 48.810, "lon": 6.713 },
+    { "id": "harjavalta", "label": "Fortum, Harjavalta (hydromet)", "stage": "Refiner", "key": "EU", "pools": ["Recycled units"], "lat": 61.315, "lon": 22.130 },
+    { "id": "veolia", "label": "Veolia, Grand Est (hydromet)", "stage": "Refiner", "key": "EU", "pools": ["Recycled units"], "lat": 49.254, "lon": 6.141 },
+    { "id": "eu_cam", "label": "EU CAM plant (stylized)", "stage": "Plant", "key": "EU", "pools": ["DRC hydroxide", "Indonesian MHP", "Recycled units"], "lat": 50.259, "lon": 19.020 }
+  ],
+  "routes": [
+    { "pool": "DRC hydroxide", "legs": [
+      { "from": "kolwezi", "to": "kasumbalesa", "mode": "land" },
+      { "from": "kasumbalesa", "to": "durban", "mode": "land" },
+      { "from": "durban", "to": "huayou", "mode": "sea" },
+      { "from": "huayou", "to": "eu_cam", "mode": "sea" } ] },
+    { "pool": "Indonesian MHP", "legs": [
+      { "from": "morowali", "to": "obi", "mode": "sea" },
+      { "from": "obi", "to": "eu_cam", "mode": "sea" },
+      { "from": "weda_bay", "to": "obi", "mode": "sea" } ] },
+    { "pool": "Recycled units", "legs": [
+      { "from": "dieuze", "to": "harjavalta", "mode": "land" },
+      { "from": "harjavalta", "to": "eu_cam", "mode": "land" },
+      { "from": "dieuze", "to": "veolia", "mode": "land" } ] }
+  ]
+}

@@ -1,0 +1,1303 @@
+{
+  "signals": [
+    {
+      "date": "2025-01-02",
+      "title": "Jervois Global enters Chapter 11 rescue amid cobalt price slump",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/cobalt-miner-jervois-in-rescue-deal-after-struggle-to-compete-with-china/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-01-30",
+      "title": "Glencore reports 8% drop in 2024 own-sourced cobalt output",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "Mine",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-up",
+      "source_publisher": "Glencore plc",
+      "source_url": "https://www.glencore.com/media-and-insights/news/full-year-2024-production-report",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-01-31",
+      "title": "USGS reports record 2024 global cobalt output and 76% DRC share",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "Mine",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-down",
+      "source_publisher": "U.S. Geological Survey",
+      "source_url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-cobalt.pdf",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-02-22",
+      "title": "DRC ARECOMS suspends all cobalt exports for four months",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "International Energy Agency",
+      "source_url": "https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-02-25",
+      "title": "CMOC keeps TFM and KFM operating normally under DRC export suspension",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "CMOC Group Limited",
+      "source_url": "https://en.cmoc.com/html/2025/News_0225/72.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-02-27",
+      "title": "DRC export ban triggers 15% Wuxi futures surge and spot spike",
+      "family": "Political",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "CRU Group",
+      "source_url": "https://www.crugroup.com/en/communities/thought-leadership/2025/the-drc-shock-cobalt-export-ban-what-to-expect/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-02-28",
+      "title": "OECD-IEA report finds cobalt leads critical minerals in supply-chain traceability",
+      "family": "Out-of-Country",
+      "channel": "Compliance",
+      "node": "refiner",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "OECD",
+      "source_url": "https://www.oecd.org/en/publications/the-role-of-traceability-in-critical-mineral-supply-chains_edb0a451-en.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-03-11",
+      "title": "USGS outlook flags stalled North American cobalt projects amid surplus",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "Mine",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-up",
+      "source_publisher": "U.S. Geological Survey",
+      "source_url": "https://pubs.usgs.gov/publication/sir20255021",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-03-12",
+      "title": "LME launches weekly electronic cobalt liquidity window with fee waiver",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-down",
+      "source_publisher": "London Metal Exchange",
+      "source_url": "https://www.lme.com/metals/ev/lme-cobalt",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-03-24",
+      "title": "CMOC doubles 2024 cobalt output to 114,165 tonnes in DRC",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "Mine",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-up",
+      "source_publisher": "CMOC Group Limited",
+      "source_url": "https://en.cmoc.com/html/2025/News_0324/73.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-03-25",
+      "title": "EU selects 47 CRMA strategic projects including cobalt supply chains",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "refiner",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/eu-unveils-47-strategic-projects-to-secure-critical-minerals-access/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-03-26",
+      "title": "DRC and China export barriers drive Q1 2025 cobalt price rally",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "CRU Group",
+      "source_url": "https://www.crugroup.com/en/communities/thought-leadership/2025/cru-commodity-price-performance-export-bans-trigger-minor-metals-and-cobalt-rally/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-03-26",
+      "title": "Electra secures $54 million funding for Ontario cobalt sulfate refinery",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-down",
+      "source_publisher": "Mining Technology",
+      "source_url": "https://www.mining-technology.com/news/electra-battery-cobalt-sulphate-refinery/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-04-04",
+      "title": "China imposes dual-use export controls covering samarium-cobalt alloys and magnets",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "refiner",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "International Energy Agency",
+      "source_url": "https://www.iea.org/policies/26796-export-controls-on-certain-medium-and-heavy-rare-earth-items",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-04-11",
+      "title": "Glencore Lualaba cobalt mines KCC and Mutanda obtain Copper Mark",
+      "family": "Societal",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "Engineering News",
+      "source_url": "https://www.engineeringnews.co.za/article/copper-mark-awarded-to-two-of-glencores-drc-operations-2025-04-11",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-04-14",
+      "title": "ERG Metalkol signs second five-year Cahier des Charges in Lualaba",
+      "family": "Societal",
+      "channel": "Compliance",
+      "node": "plant",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-down",
+      "source_publisher": "ERG Africa",
+      "source_url": "https://www.ergafrica.com/wp-content/uploads/Press-Release-Metalkol-SA-Eurasian-Resources-Groups-ERG-entity-strengthens-commitment-to-local-communities-with-the-signing-of-a-new-Commitment-Register-Cahier-des-Charges.pdf",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-04-25",
+      "title": "CMOC Q1 2025 cobalt output rises 20.7% during export ban",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "Mine",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "CMOC Group Limited",
+      "source_url": "https://en.cmoc.com/html/2025/News_0425/78.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-04-30",
+      "title": "Glencore stockpiles DRC cobalt in-country during ban despite 44% surge",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Glencore plc",
+      "source_url": "https://www.glencore.com/media-and-insights/news/first-quarter-production-report-2025",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-05-05",
+      "title": "18th OECD Minerals Forum advances due diligence and traceability policy alignment",
+      "family": "Out-of-Country",
+      "channel": "Compliance",
+      "node": "refiner",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "OECD",
+      "source_url": "https://www.oecd.org/en/events/2025/05/oecd-forum-on-responsible-mineral-supply-chains.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-05-05",
+      "title": "Amnesty flags Kolwezi community challenges to cobalt-linked forced evictions at UN",
+      "family": "Societal",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-up",
+      "source_publisher": "Amnesty International",
+      "source_url": "https://www.amnesty.org/en/documents/ior40/9325/2025/en/",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-05-12",
+      "title": "OECD inventory finds 67 percent of global cobalt exports face restrictions",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "OECD",
+      "source_url": "https://www.oecd.org/en/publications/oecd-inventory-of-export-restrictions-on-industrial-raw-materials-2025_facc714b-en.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-05-14",
+      "title": "Cobalt Institute reports 36 kt 2024 surplus and 12% Indonesia share",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-down",
+      "source_publisher": "Cobalt Institute",
+      "source_url": "https://www.cobaltinstitute.org/wp-content/uploads/2025/05/Cobalt-Market-Report-2024.pdf",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-05-15",
+      "title": "Artisanal miners vandalize Shabara site and haulage trucks near Kolwezi",
+      "family": "Societal",
+      "channel": "Logistics",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-up",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2025/05/15/actualite/securite/kolwezi-des-ong-denoncent-les-violences-des-creuseurs-sur-un-site",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-05-15",
+      "title": "DRC considers stricter post-ban cobalt export curbs and Indonesia coordination",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Mining Technology",
+      "source_url": "https://www.mining-technology.com/news/drc-cobalt-export-ban/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-05-20",
+      "title": "ERG refinances $150M Metalkol pre-export facility with Bank of China",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-down",
+      "source_publisher": "ERG Africa",
+      "source_url": "https://www.ergafrica.com/wp-content/uploads/Press-release-Eurasian-Resources-Group-wins-TXFs-2024-Metals-and-Mining-Deal-of-the-Year-for-US-150-million-African-copper-pre-export-financing-with-Bank-of-China-and-Glencore.pdf",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-05-21",
+      "title": "IEA warns China to hold over 60% of refined cobalt through 2035",
+      "family": "Out-of-Country",
+      "channel": "Logistics",
+      "node": "refiner",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "International Energy Agency",
+      "source_url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals",
+      "confidence": "Estimate"
+    },
+    {
+      "date": "2025-06-11",
+      "title": "Glencore declares force majeure on DRC cobalt deliveries after ban",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/glencore-halted-some-cobalt-deliveries-over-congo-export-ban/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-06-21",
+      "title": "ARECOMS extends DRC cobalt export ban by three additional months",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2025/06/21/rdc-kinshasa-prolonge-de-trois-mois-la-suspension-des-exportations-de-cobalt-face-des",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-06-23",
+      "title": "BGR study quantifies African artisanal mining at 6% of global cobalt",
+      "family": "Societal",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-up",
+      "source_publisher": "Federal Institute for Geosciences and Natural Resources (BGR)",
+      "source_url": "https://www.bgr.bund.de/SharedDocs/Meldungen/DE/Allgemeines/2025/2025-06-23_kritische-rohstoffe-kleinbergbau-afrika.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-06-23",
+      "title": "Cobalt Institute warns fragmented EU chemicals rules stall refining investments",
+      "family": "Out-of-Country",
+      "channel": "Compliance",
+      "node": "refiner",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Cobalt Institute",
+      "source_url": "https://www.cobaltinstitute.org/news/securing-the-future-of-europes-critical-raw-materials-sector/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-06-23",
+      "title": "DRC ban extension lifts Wuxi cobalt 10% and hydroxide above $12/lb",
+      "family": "Political",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "Benchmark Mineral Intelligence",
+      "source_url": "https://source.benchmarkminerals.com/article/the-drc-extends-cobalt-export-ban-whats-next-for-the-market",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-06-24",
+      "title": "DRC promotes Lobito rail corridor at Luanda US-Africa Business Summit",
+      "family": "Out-of-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-down",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2025/06/24/actualite/societe/le-corridor-de-lobito-constitue-un-levier-strategique-pour-la-stabilite",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-06-27",
+      "title": "DRC and Rwanda sign Washington peace agreement with minerals provisions",
+      "family": "Political",
+      "channel": "Compliance",
+      "node": "corridor",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "U.S. Department of State",
+      "source_url": "https://www.state.gov/peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-06-30",
+      "title": "IXM declares force majeure on DRC cobalt contracts",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/cmocs-ixm-declares-force-majeure-on-cobalt-deliveries-from-congo/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-07-01",
+      "title": "Voluntary Chinese overseas mining rules show enforcement gaps across cobalt supply",
+      "family": "Out-of-Country",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Global Witness",
+      "source_url": "https://globalwitness.org/en/campaigns/transition-minerals/can-china-fix-the-problems-with-transition-mineral-mining-abroad/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-07-09",
+      "title": "Kinshasa signs US lobbying deals targeting Lobito copper-cobalt access",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Global Witness",
+      "source_url": "https://globalwitness.org/en/campaigns/transition-minerals/revealed-trump-linked-firms-cash-in-on-mineral-lobbying-deals-as-us-cuts-aid/",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-07-24",
+      "title": "DRC ban lifts European cobalt to $15.50/lb; Chinese refiner utilization halves",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "CRU Group",
+      "source_url": "https://www.crugroup.com/en/communities/thought-leadership/2025/cobalt-curbs-beyond-the-drcs-export-ban-extension/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-07-28",
+      "title": "DRC leverages cobalt export freeze to promote domestic processing plants",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "plant",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Mining Technology",
+      "source_url": "https://www.mining-technology.com/news/congo-cobalt-export-ban-encourage-domestic-processing/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-07-30",
+      "title": "DRC cobalt export ban lifts Glencore H1 copper unit cash costs",
+      "family": "Political",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "Glencore plc",
+      "source_url": "https://www.glencore.com/media-and-insights/news/half-year-production-report-2025",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-08-21",
+      "title": "US Defense Logistics Agency launches $500 million cobalt stockpile tender",
+      "family": "Out-of-Country",
+      "channel": "Policy/Quota",
+      "node": "refiner",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/us-military-seeks-to-stockpile-cobalt-for-first-time-in-decades/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-08-24",
+      "title": "CMOC H1 2025 cobalt output climbs 13.1% to 61,073 tonnes",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "CMOC Group Limited",
+      "source_url": "https://en.cmoc.com/html/2025/News_0824/80.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-09-11",
+      "title": "ERG and Gecamines settle ICC arbitration over Swanmines DRC project",
+      "family": "Political",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/erg-settles-with-gecamines-over-drc-swanmines-project/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-09-12",
+      "title": "EU agencies ENABEL and SIDA advance Dilolo-Kolwezi Lobito rail rehabilitation",
+      "family": "Out-of-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-down",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2025/09/12/actualite/economie/corridor-de-lobito-lunion-europeenne-sengage-pour-le-developpement",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-09-20",
+      "title": "DRC ARECOMS replaces cobalt export ban with 96,600-tonne annual quota",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "International Energy Agency",
+      "source_url": "https://www.iea.org/policies/29138-drc-arecoms-decision-no-0042025-cobalt-quota-system",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-09-20",
+      "title": "Mines Minister reviews encroachments and power deficit at Tenke Fungurume",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-up",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2025/09/20/lenvahissement-des-sites-miniers-le-deficit-energetique-au-coeur-de-la-visite-tfm-du",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-09-30",
+      "title": "DRC cobalt export quotas risk accelerating battery-maker shift to alternatives",
+      "family": "Out-of-Country",
+      "channel": "Policy/Quota",
+      "node": "plant",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-down",
+      "source_publisher": "S&P Global Commodity Insights",
+      "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/093025-dr-congo-cobalt-export-quotas-risk-spurring-buyer-shift-to-alternatives",
+      "confidence": "Estimate"
+    },
+    {
+      "date": "2025-10-05",
+      "title": "DRC reports cobalt metal price nearly doubled to $42,108 during freeze",
+      "family": "Political",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2025/10/05/rdc-felix-tshisekedi-maintient-la-ligne-de-regulation-stricte-du-secteur-du-cobalt",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-10-10",
+      "title": "CRU forecasts cobalt prices approaching 2022 highs under DRC export quotas",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "CRU Group",
+      "source_url": "https://www.crugroup.com/en/communities/thought-leadership/2025/policy-events-drive-prices-setting-the-scene-for-a-turbulent-2026/",
+      "confidence": "Estimate"
+    },
+    {
+      "date": "2025-10-10",
+      "title": "Metalkol and SNEL inaugurate 120 kV Nseke-RO power line in Kolwezi",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-down",
+      "source_publisher": "ERG Africa",
+      "source_url": "https://www.ergafrica.com/wp-content/uploads/Press-Release-Metalkol-SA-a-Eurasian-Resources-Group-ERG-company-and-SNEL-SA-inaugurate-first-circuit-of-120-kV-Nseke-RO-line-to-strengthen-power-supply-in-Kolwezi-1.pdf",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-10-11",
+      "title": "ARECOMS warns miners of quota revocation for shortfalls or violations",
+      "family": "Political",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/congo-to-revoke-cobalt-quotas-for-companies-that-fail-to-export-full-volume/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-10-13",
+      "title": "ARECOMS allocates Q4 2025 cobalt quotas to 21 operators",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "bankable.africa",
+      "source_url": "https://bankable.africa/en/mining/1310-1826-in-drc-cobalt-quota-shake-up-cmoc-wins-the-largest-share-and-a-major-headache",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-10-16",
+      "title": "US Defense Logistics Agency cancels $500 million cobalt stockpile tender",
+      "family": "Out-of-Country",
+      "channel": "Compliance",
+      "node": "refiner",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/us-cancels-500-million-cobalt-tender-in-critical-minerals-blow/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-10-23",
+      "title": "Electra closes financing to complete Ontario cobalt sulfate refinery",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-down",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/electra-fully-funded-to-build-north-americas-first-cobalt-refinery/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-10-24",
+      "title": "Civil society challenges legality of ARECOMS advance royalty prepayment rule",
+      "family": "Societal",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2025/10/24/rdc-pour-jean-pierre-okenda-les-decisions-administratives-prises-par-larecoms-obligeant",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-10-24",
+      "title": "DRC cobalt producers remain stalled awaiting ARECOMS export approvals",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/congos-cobalt-producers-still-waiting-for-export-approvals/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-10-29",
+      "title": "Glencore discloses 22% DRC cobalt quota share and pivots to copper",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Glencore plc",
+      "source_url": "https://www.glencore.com/media-and-insights/news/third-quarter-2025-production-report",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-11-07",
+      "title": "ERG Africa publishes 2025 Metalkol Clean Cobalt and RMAP assurance report",
+      "family": "In-Country",
+      "channel": "Compliance",
+      "node": "plant",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "ERG Africa",
+      "source_url": "https://www.ergafrica.com/wp-content/uploads/ERG-Clean-Cobalt-and-Copper-Performance-Report-2025.pdf",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-11-14",
+      "title": "EGC launches first 1,000-tonne traceable artisanal cobalt batch in Kolwezi",
+      "family": "In-Country",
+      "channel": "Compliance",
+      "node": "plant",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-down",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2025/11/14/actualite/economie/kolwezi-legc-lance-sa-premiere-production-de-1-000-tonnes-de-cobalt",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-11-17",
+      "title": "Bridge collapse at Mulondo mine in Lualaba kills at least 32",
+      "family": "Societal",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-up",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2025/11/17/actualite/environnement/le-gouvernement-du-lualaba-annonce-un-bilan-provisoire-de-32",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-11-19",
+      "title": "DRC Mines Ministry designates 64 artisanal mining zones across Lualaba",
+      "family": "Political",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-down",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2025/11/19/lualaba-apres-le-drame-ayant-fait-des-dizaines-de-morts-le-ministre-des-mines-annonce",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-11-21",
+      "title": "US Defense Logistics Agency reopens $500 million cobalt tender amid rally",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/us-reopens-500m-tender-as-cobalt-prices-soar/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-11-24",
+      "title": "European cobalt industry warns draft 10 ug/m3 OEL threatens EU plants",
+      "family": "Political",
+      "channel": "Compliance",
+      "node": "plant",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Cobalt Institute",
+      "source_url": "https://www.cobaltinstitute.org/news/preventing-the-eus-imminent-self-destruction-of-its-cobalt-industry/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-11-25",
+      "title": "Ivanhoe Mines and SNEL complete 178 MW Inga II Turbine 5 ramp-up",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-down",
+      "source_publisher": "Ivanhoe Mines Ltd.",
+      "source_url": "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-announces-completion-of-hydropower-ramp-up-of-178-megawatt-turbine-5-at-inga-ii/",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-11-28",
+      "title": "DRC Mines Minister defends cobalt export freeze as market-control policy",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2025/11/28/la-rdc-annonce-la-reprise-imminente-des-exportations-du-cobalt-mais-martele-en-ce-qui",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-03",
+      "title": "DRC export hiatus creates three-to-four-month feedstock lag for Chinese refiners",
+      "family": "Out-of-Country",
+      "channel": "Logistics",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/column-congos-attempt-to-control-cobalt-market-risks-becoming-supply-shock/",
+      "confidence": "Estimate"
+    },
+    {
+      "date": "2025-12-04",
+      "title": "Lobito Corridor rail upgrade puts 6,500 Kolwezi residents at eviction risk",
+      "family": "Societal",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "Global Witness",
+      "source_url": "https://globalwitness.org/en/campaigns/transition-minerals/thousands-in-drc-could-face-eviction-from-lobito-corridor-railway/",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-12-04",
+      "title": "US and DRC sign Strategic Partnership Agreement",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-down",
+      "source_publisher": "International Energy Agency",
+      "source_url": "https://www.iea.org/policies/29541-drc-us-strategic-partnership-agreement",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-12-04",
+      "title": "US and EU issue joint pledge backing Lobito critical minerals corridor",
+      "family": "Out-of-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-down",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2025/12/04/lobito-washington-et-bruxelles-reaffirment-leur-soutien-au-corridor-strategique",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-05",
+      "title": "DRC Mines Ministry, Cobalt Institute, and USMCC align on ESG standards",
+      "family": "Societal",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-down",
+      "source_publisher": "Cobalt Institute",
+      "source_url": "https://www.cobaltinstitute.org/news/strengthening-esg-for-a-competitive-cobalt-future-cobalt-institute-hosts-workshop-in-kinshasa/",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-12-07",
+      "title": "DRC mandates 48-hour 10% royalty prepayment and export certificates",
+      "family": "In-Country",
+      "channel": "Compliance",
+      "node": "corridor",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/congo-sets-new-export-conditions-to-keep-tight-grip-on-cobalt/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-08",
+      "title": "DRC mining lobby seeks urgent talks to clear cobalt export backlog",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/congo-miners-urge-urgent-talks-to-clear-cobalt-export-backlog/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-09",
+      "title": "Cobalt hydroxide prices jump as DRC rules tighten battery feedstock",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/costs-of-ev-battery-material-cobalt-hydroxide-jump-on-congo-export-restrictions/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-09",
+      "title": "Glencore clears first test cobalt cargo under DRC quota system",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-down",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/glencore-to-ship-first-cobalt-cargo-under-congos-new-quota-system/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-11",
+      "title": "ARECOMS lets miners retain unused 2025 cobalt quotas amid delays",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "Mine",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-down",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/congo-to-let-cobalt-miners-keep-2025-quotas-after-exports-delay/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "OECD cobalt study warns export controls raise costs amid refining bottlenecks",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "OECD",
+      "source_url": "https://www.oecd.org/en/publications/trade-and-domestic-effects-of-export-restrictions_502e3bcf-en.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-12-21",
+      "title": "Truckers strike on Lubumbashi-Kasumbalesa corridor over $100 provincial scanner fee",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/index.php/2025/12/21/haut-katanga-greve-des-transporteurs-des-vehicules-sur-la-route-kasumbalesa-la-suite",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-22",
+      "title": "BGR 2024 raw materials report flags German import dependence on cobalt",
+      "family": "Out-of-Country",
+      "channel": "Logistics",
+      "node": "refiner",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "Federal Institute for Geosciences and Natural Resources (BGR)",
+      "source_url": "https://www.bgr.bund.de/SharedDocs/Pressemitteilungen/DE/BGR/bgr-2025-12-22_bericht-zur-rohstoffsituation.html",
+      "confidence": "High"
+    },
+    {
+      "date": "2025-12-22",
+      "title": "DRC officials sample CMOC cobalt cargo ahead of first shipment",
+      "family": "In-Country",
+      "channel": "Compliance",
+      "node": "plant",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-down",
+      "source_publisher": "MINING.COM",
+      "source_url": "https://www.mining.com/web/congo-collects-samples-for-cmocs-first-cobalt-shipment-sources-say/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-22",
+      "title": "DRC truck congestion and quota delays disrupt Asian and European cobalt supply",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "S&P Global Commodity Insights",
+      "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/122225-commodties-2026-cobalt-supply-delays-from-drc-spark-uncertainty-in-asian-european-markets",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-24",
+      "title": "DRC resumes cobalt exports after ten-month suspension under quota system",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-down",
+      "source_publisher": "Agence Ecofin",
+      "source_url": "https://www.agenceecofin.com/actualites/2412-134528-rdc-reprise-annoncee-des-exportations-de-cobalt-sur-fond-d",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-25",
+      "title": "Mines Minister suspends artisanal copper-cobalt trading and processing nationwide",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "plant",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2025/12/25/actualite/economie/les-negociants-miniers-du-lualaba-contre-la-suspension-de",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2025-12-28",
+      "title": "Two killed as artisanal miners barricade Kolwezi roads over plant ban",
+      "family": "Societal",
+      "channel": "Logistics",
+      "node": "plant",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-up",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2025/12/28/actualite/societe/deux-morts-et-plusieurs-blesses-dans-la-grogne-des-creuseurs-artisanaux",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-07",
+      "title": "DRC partially lifts Lualaba plant ban while keeping Haut-Katanga sanctions",
+      "family": "In-Country",
+      "channel": "Compliance",
+      "node": "plant",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Actualite.cd",
+      "source_url": "https://actualite.cd/2026/01/07/lualaba-levee-de-la-mesure-de-suspension-de-lexploitation-artisanale-de-cuivre-et-de",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-08",
+      "title": "Attacks on Zambian transporters on Kasumbalesa-Kolwezi road",
+      "family": "In-Country",
+      "channel": "Logistics",
+      "node": "corridor",
+      "kpi_impacted": "Corridor Exposure Index",
+      "direction": "Risk-up",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2026/01/08/actualite/societe/attaques-contre-les-transporteurs-zambiens-kinshasa-rassure",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-08",
+      "title": "Electra advances Ontario cobalt refinery construction toward 2027 commissioning",
+      "family": "Out-of-Country",
+      "channel": "Logistics",
+      "node": "refiner",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-down",
+      "source_publisher": "Investing News Network",
+      "source_url": "https://investingnews.com/electra-provides-update-on-refinery-project-progress/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-10",
+      "title": "Lualaba security forces arrest 82 youth after Kolwezi mining unrest",
+      "family": "In-Country",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "In-Country Instability Index",
+      "direction": "Risk-up",
+      "source_publisher": "Infos 27",
+      "source_url": "https://infos27.cd/2026/01/10/kolwezi-apres-les-violences-82-jeunes-interpelles-et-le-pouvoir-local-hausse-le-",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-13",
+      "title": "Cobalt metal jumps 130% and hydroxide 328% across 2025 DRC curbs",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "Investing News Network",
+      "source_url": "https://investingnews.com/daily/resource-investing/battery-metals-investing/cobalt-investing/cobalt-market-update/",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-13",
+      "title": "DRC National Assembly deploys inquiry commission to Lualaba artisanal mines",
+      "family": "Political",
+      "channel": "Compliance",
+      "node": "Mine",
+      "kpi_impacted": "Regulatory Horizon Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Radio Okapi",
+      "source_url": "https://www.radiookapi.net/2026/01/13/actualite/societe/exploitation-artisanale-des-minerais-une-enquete-parlementaire-depechee",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-13",
+      "title": "Global cobalt output reaches 330 kilotonnes in 2025 on Indonesian HPAL",
+      "family": "Out-of-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "Alternative Supply Readiness",
+      "direction": "Risk-down",
+      "source_publisher": "Mining Technology",
+      "source_url": "https://www.mining-technology.com/analyst-comment/drc-indonesia-anchor-global-cobalt-supply/",
+      "confidence": "Estimate"
+    },
+    {
+      "date": "2026-01-15",
+      "title": "Kamoa-Kakula 1,200 tpd smelter acid eases Kolwezi $700/t shortage",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "plant",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-down",
+      "source_publisher": "Ivanhoe Mines Ltd.",
+      "source_url": "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-provides-2025-production-results-2026-production-guidance/",
+      "confidence": "High"
+    },
+    {
+      "date": "2026-01-28",
+      "title": "DRC cobalt reference price climbs to $55,577 per tonne",
+      "family": "In-Country",
+      "channel": "Cost",
+      "node": "refiner",
+      "kpi_impacted": "Price Transmission Lag",
+      "direction": "Risk-up",
+      "source_publisher": "MediaCongo.net",
+      "source_url": "https://www.mediacongo.net/article-actualite-159923_cobalt_et_or_en_progression_un_signal_positif_pour_les_recettes_d_exportation.html",
+      "confidence": "Medium"
+    },
+    {
+      "date": "2026-01-29",
+      "title": "Glencore reports zero Q4 DRC cobalt exports and pulls 2026 guidance",
+      "family": "Political",
+      "channel": "Policy/Quota",
+      "node": "corridor",
+      "kpi_impacted": "Quota Compliance Risk",
+      "direction": "Risk-up",
+      "source_publisher": "Glencore plc",
+      "source_url": "https://www.glencore.com/media-and-insights/news/full-year-2025-production-report",
+      "confidence": "High"
+    }
+  ],
+  "kpis": [
+    {
+      "name": "Quota Compliance Risk",
+      "value": "18,125 t Q4-2025 export quota; 96,600 t/yr cap for 2026-2027",
+      "status": "yellow",
+      "trigger": "ARECOMS revokes a producer quota, issues new allocations below one quarter of the annual cap, or the DRC re-suspends exports"
+    },
+    {
+      "name": "Alternative Supply Readiness",
+      "value": "Indonesia ~12% of supply and fastest-growing; Electra financing closed; Jervois in Chapter 11; US DLA $500M tender reopened",
+      "status": "yellow",
+      "trigger": "Indonesian MHP output stalls two consecutive quarters or a major Western cobalt project financing unwinds"
+    },
+    {
+      "name": "Corridor Exposure Index",
+      "value": "Kasumbalesa axis congested after December strike; Lobito rail pledges active; first quota cargo cleared 2025-12",
+      "status": "yellow",
+      "trigger": "A Kasumbalesa-Kolwezi blockade or Lobito rail stoppage lasting more than one week"
+    },
+    {
+      "name": "In-Country Instability Index",
+      "value": "32 dead at Kalando (2025-11); Kolwezi riots 2025-12-28 with 2 dead; 82 arrests; 64 ZEA zones pledged, allocation slow",
+      "status": "red",
+      "trigger": "A new mass-casualty incident or a new protest wave disrupting mine-to-corridor transport in Lualaba"
+    },
+    {
+      "name": "Regulatory Horizon Risk",
+      "value": "EU Battery Regulation due diligence live; DRC domestic-processing mandate and nationwide ASM trading ban pending full enforcement",
+      "status": "yellow",
+      "trigger": "DRC turns the domestic-processing mandate into enforceable decrees or the EU sets a cobalt occupational limit of 10 ug/m3"
+    },
+    {
+      "name": "Price Transmission Lag",
+      "value": "Metal $24,343/t (2025-01) to $53,005/t (2025-12); hydroxide payables 55% to ~100% of metal; 3-4 month feedstock lag",
+      "status": "red",
+      "trigger": "Payable share falls below 80% or the LME-to-sulphate spread exceeds $4/lb for a full quarter"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Quota tightening",
+      "condition": "The DRC keeps the ARECOMS quota regime (96,600 t/yr) and tightens enforcement: revocation warnings, shorter payment windows and quota backlogs persist into 2026",
+      "trigger": "ARECOMS revokes a major producer's quota or Q1-2026 allocations fall well below one quarter of the annual cap",
+      "action": "Lock quota-backed volumes contractually, pre-qualify Indonesian MHP and recycled cobalt suppliers, hold a 3-month inventory buffer and renegotiate payables quarterly"
+    },
+    {
+      "name": "Quota stability, Indonesian recovery",
+      "condition": "The quota system runs predictably while Indonesian MHP supply keeps growing and hydroxide payables ease from about 100% toward historical levels",
+      "trigger": "Cobalt hydroxide payable share stays below 80% of the metal price for a full quarter",
+      "action": "Rebuild spot purchases, shift part of long-term contracts to Indonesian feedstock and postpone marginal inventory purchases to capture lower payables"
+    },
+    {
+      "name": "Escalation",
+      "condition": "A new export suspension, a protracted blockade on the Kasumbalesa-Kolwezi axis or renewed large-scale Lualaba unrest stops export logistics for weeks",
+      "trigger": "A new export suspension announcement, a corridor blockade longer than one week, or a wave of producer force-majeure declarations",
+      "action": "Activate pre-qualified alternative suppliers, reroute volumes via the Lobito rail corridor, draw strategic inventory and escalate to government-level quota renegotiation"
+    }
+  ],
+  "prices": [
+    {
+      "month": "2025-01",
+      "index": 100
+    },
+    {
+      "month": "2025-02",
+      "index": 90
+    },
+    {
+      "month": "2025-03",
+      "index": 100
+    },
+    {
+      "month": "2025-04",
+      "index": 110
+    },
+    {
+      "month": "2025-05",
+      "index": 120
+    },
+    {
+      "month": "2025-06",
+      "index": 130
+    },
+    {
+      "month": "2025-07",
+      "index": 140
+    },
+    {
+      "month": "2025-08",
+      "index": 151
+    },
+    {
+      "month": "2025-09",
+      "index": 162
+    },
+    {
+      "month": "2025-10",
+      "index": 173
+    },
+    {
+      "month": "2025-11",
+      "index": 195
+    },
+    {
+      "month": "2025-12",
+      "index": 218
+    },
+    {
+      "month": "2026-01",
+      "index": 228
+    }
+  ],
+  "chain_map": [
+    {
+      "pool": "DRC hydroxide",
+      "country": "DRC",
+      "resource": "Cobalt hydroxide (30-40% Co)",
+      "nodes": [
+        {
+          "stage": "Mine",
+          "key": "DRC",
+          "label": "Kolwezi, Lualaba"
+        },
+        {
+          "stage": "Corridor",
+          "key": "DRC-ZA-Durban",
+          "label": "Kolwezi-Kasumbalesa-Durban (road)"
+        },
+        {
+          "stage": "Refiner",
+          "key": "China",
+          "label": "Chinese refineries (Huayou, GEM, Jinchuan)"
+        },
+        {
+          "stage": "Plant",
+          "key": "EU",
+          "label": "EU CAM plant"
+        }
+      ]
+    },
+    {
+      "pool": "Indonesian MHP",
+      "country": "Indonesia",
+      "resource": "Mixed hydroxide precipitate (Ni:Co 8-10:1)",
+      "nodes": [
+        {
+          "stage": "Mine",
+          "key": "Indonesia",
+          "label": "Morowali (IMIP) or Weda Bay / Obi (HPAL)"
+        },
+        {
+          "stage": "Corridor",
+          "key": "Indonesia-shortsea",
+          "label": "Inter-island short-sea, then ocean to EU/China"
+        },
+        {
+          "stage": "Refiner",
+          "key": "Indonesia",
+          "label": "Obi / Morowali hydromet; overflow to China"
+        },
+        {
+          "stage": "Plant",
+          "key": "EU",
+          "label": "EU CAM plant"
+        }
+      ]
+    },
+    {
+      "pool": "Recycled units",
+      "country": "EU",
+      "resource": "Black mass",
+      "nodes": [
+        {
+          "stage": "Mine",
+          "key": "EU",
+          "label": "EU shredding sites (e.g. Dieuze, France)"
+        },
+        {
+          "stage": "Corridor",
+          "key": "EU-intra",
+          "label": "Intra-EU road/rail (hazardous waste)"
+        },
+        {
+          "stage": "Refiner",
+          "key": "EU",
+          "label": "Fortum Harjavalta / Veolia Grand Est"
+        },
+        {
+          "stage": "Plant",
+          "key": "EU",
+          "label": "EU CAM plant"
+        }
+      ]
+    }
+  ]
+}

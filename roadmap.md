@@ -1,0 +1,12 @@
+# Roadmap
+- [x] Five small fixes (Backtest sentence, tab hash, titles, mobile tabs, KPI status labels)
+- [x] Structured Scenario model shared with KPI triggers
+- [x] Scenario Tree escalation ladder redesign
+- [x] Scenario detail card (triggers, evidence, chain change, actions, decide-by)
+- [ ] Backtest data file (prices, regimes, breaking points, shared triggers)
+- [ ] Backtest zoomable d3 chart with signal row and overview brush
+- [ ] Backtest scrubbing cursor, range slider, keyboard controls and readout panel
+- [ ] Backtest breaking-point badges, Prev/Play tour/Next, breaking-point readout card
+- [ ] Backtest trigger fire lines + lead-time summary table and sentence
+- [ ] Backtest URL view state, mobile layout, signal filters, legend, a11y, price source note
+- [ ] (optional) Scenario Tree 'Show logic' decision-tree view, #scenarios-logic

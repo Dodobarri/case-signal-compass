@@ -1,0 +1,193 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The design lives in this file: oklch color tokens on the shadcn variables
+ * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
+ * new tokens as needed, font tokens, and custom styles and animations.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --color-brand-cobalt: var(--brand-cobalt);
+  --color-optimal: var(--corridor-optimal);
+  --color-risk: var(--corridor-risk);
+  --color-ice: var(--corridor-ice);
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+  --radius-4xl: 0;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-family-political: var(--family-political);
+  --color-family-societal: var(--family-societal);
+  --color-family-incountry: var(--family-incountry);
+  --color-family-outcountry: var(--family-outcountry);
+  --color-confidence-high: var(--confidence-high);
+  --color-confidence-medium: var(--confidence-medium);
+  --color-confidence-estimate: var(--confidence-estimate);
+  --color-status-green: var(--status-green);
+  --color-status-yellow: var(--status-yellow);
+  --color-status-red: var(--status-red);
+  --font-display: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "League Spartan", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  /* ---- Brand (isolated: change the background ONLY here) ---- */
+  --corridor-background: #4A5468;   /* slate */
+  --brand-cobalt: #0047AB;          /* kept: selection / interaction */
+  --corridor-midnight: #121A3A;     /* logo plate, cards */
+  --corridor-cream: #FFF6EC;        /* text */
+  --corridor-mist: #DCE1EA;         /* secondary text */
+  --corridor-ice: #BFD3F2;          /* accent on slate: links, emphasis, focus */
+  --corridor-risk: #820B0B;         /* RISK fill only */
+  --corridor-risk-line: #FF7B6B;    /* RISK strokes/borders on dark */
+  --corridor-optimal: #FFB854;      /* RECOMMENDED fill only (one CTA per screen) */
+
+  /* ---- shadcn tokens ---- */
+  --radius: 0rem;
+  --background: var(--corridor-background);
+  --foreground: #FFF6EC;
+  --card: #121A3A;
+  --card-foreground: #FFF6EC;
+  --popover: #121A3A;
+  --popover-foreground: #FFF6EC;
+  --primary: #0047AB;               /* selected toggles/tabs = cobalt (NOT amber) */
+  --primary-foreground: #FFF6EC;
+  --secondary: #121A3A;
+  --secondary-foreground: #FFF6EC;
+  --muted: #121A3A;
+  --muted-foreground: #DCE1EA;
+  --accent: #121A3A;                /* hover surfaces */
+  --accent-foreground: #BFD3F2;
+  --destructive: #820B0B;
+  --destructive-foreground: #FFF6EC;
+  --border: rgba(255, 246, 236, 0.25);
+  --input: rgba(255, 246, 236, 0.35);
+  --ring: #BFD3F2;
+
+  /* ---- App-specific tokens (exist in the live app) ---- */
+  --status-red: #FF7B6B;            /* risk lines/borders; risk chip FILL uses --corridor-risk */
+  --status-yellow: #DCE1EA;         /* watch: neutral mist (amber is reserved for "recommended") */
+  --status-green: #BFD3F2;          /* stable: calm ice */
+  --family-political: #C4B5FD;      /* signal families: light tints readable on slate/midnight */
+  --family-societal: #F9A8D4;
+  --family-incountry: #5EEAD4;
+  --family-outcountry: #7DD3FC;
+  --confidence-high: #FFF6EC;
+  --confidence-medium: #DCE1EA;
+  --confidence-estimate: #AEB8C9;
+  --chart-1: #FFB854;               /* optimal / CORRIDOR */
+  --chart-2: #FFF6EC;               /* baseline */
+  --chart-3: #BFD3F2;               /* comparison */
+  --chart-4: #8FB3E8;
+  --chart-5: #DCE1EA;
+
+  --sidebar: #121A3A;
+  --sidebar-foreground: #FFF6EC;
+  --sidebar-primary: #0047AB;
+  --sidebar-primary-foreground: #FFF6EC;
+  --sidebar-accent: #121A3A;
+  --sidebar-accent-foreground: #BFD3F2;
+  --sidebar-border: rgba(255, 246, 236, 0.25);
+  --sidebar-ring: #BFD3F2;
+}
+
+.font-display { font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+h1 em, h2 em, .font-display em { font-style: normal; font-weight: 300; color: var(--corridor-ice); }
+
+/* ---- Rigid geometry: no shadows, no rounding ---- */
+*, *::before, *::after { box-shadow: none !important; }
+.rounded, .rounded-sm, .rounded-md, .rounded-lg, .rounded-xl, .rounded-full { border-radius: 0 !important; }
+
+/* ---- Logo (prefer the SVG file /corridor-logo.svg; this is the CSS fallback) ---- */
+.corridor-logo { display: inline-block; background: var(--corridor-midnight); color: var(--corridor-cream);
+  font-family: "IBM Plex Sans", sans-serif; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  padding: 0.55em 0.75em 0.5em 0.9em; line-height: 1; }
+
+/* ---- Chain chips (canonical) ---- */
+.chip-risk     { background: var(--corridor-risk); color: var(--corridor-cream); font-weight: 600; }
+.chip-neutral  { background: #FFFFFF; color: var(--corridor-midnight); border: 1.5px solid var(--corridor-midnight); font-weight: 600; }
+.chip-optimal  { background: var(--corridor-optimal); color: var(--corridor-midnight); font-weight: 600; }
+.chip-selected { background: #FFFFFF; color: var(--brand-cobalt); border: 2px solid var(--brand-cobalt); font-weight: 600; }
+
+/* ---- The ONE recommended action per screen ---- */
+.btn-optimal { background: var(--corridor-optimal); color: var(--corridor-midnight); font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em; min-height: 44px; padding: 0 20px; }
+
+
+.leaflet-container { background: #121A3A; font-family: var(--font-sans); }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--card-foreground); border-radius: 0; }
+.leaflet-container a { color: var(--corridor-ice); }
+.leaflet-control-attribution { background: rgba(18,26,58,0.8) !important; color: var(--corridor-mist) !important; }
+.leaflet-bar a { background: var(--card) !important; color: var(--foreground) !important; border-radius: 0 !important; }
+a { text-underline-offset: 2px; }
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}
