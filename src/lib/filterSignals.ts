@@ -14,9 +14,16 @@ export function filterByKpi(list: Signal[], kpi: string | null): Signal[] {
   return list.filter((s) => s.kpi_impacted === kpi);
 }
 
-export function filterFeedSignals(list: Signal[], families: Family[], kpi: string | null, direction: string, confidence: string): Signal[] {
-  return filterByKpi(filterSignals(list, families), kpi).filter((signal) =>
-    (direction === "all" || signal.direction === direction) &&
-    (confidence === "all" || signal.confidence === confidence),
+export function filterFeedSignals(
+  list: Signal[],
+  families: Family[],
+  kpi: string | null,
+  direction: string,
+  confidence: string,
+): Signal[] {
+  return filterByKpi(filterSignals(list, families), kpi).filter(
+    (signal) =>
+      (direction === "all" || signal.direction === direction) &&
+      (confidence === "all" || signal.confidence === confidence),
   );
 }

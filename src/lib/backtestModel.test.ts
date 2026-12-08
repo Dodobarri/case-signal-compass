@@ -3,14 +3,26 @@ import { signals } from "@/data/caseData";
 import { breakingPoints, signalById } from "@/data/backtest";
 import { scenarioModels } from "@/data/scenarios";
 import { backtestTriggers } from "@/data/backtest";
-import { leadRows, leadSummary, leadTime, median, parseView, priceAt, regimeAt, toMs, viewSearch } from "./backtestModel";
+import {
+  leadRows,
+  leadSummary,
+  leadTime,
+  median,
+  parseView,
+  priceAt,
+  regimeAt,
+  toMs,
+  viewSearch,
+} from "./backtestModel";
 
 describe("backtest data", () => {
   it("links every breaking point to a signal on the same date", () => {
     for (const bp of breakingPoints) expect(signalById(bp.signalId)?.date).toBe(bp.date);
   });
   it("reuses the scenario triggers", () => {
-    expect(backtestTriggers.map((t) => t.trigger)).toEqual(scenarioModels.flatMap((s) => s.triggers));
+    expect(backtestTriggers.map((t) => t.trigger)).toEqual(
+      scenarioModels.flatMap((s) => s.triggers),
+    );
   });
 });
 
@@ -30,9 +42,18 @@ describe("lead time", () => {
   it("measures from the earliest high-confidence risk-up signal with the same KPI in the 60 days before", () => {
     const r = leadTime(signals, "2025-02-22", "Quota Compliance Risk");
     const early = signals
-      .filter((s) => s.kpi_impacted === "Quota Compliance Risk" && s.direction === "Risk-up" && s.confidence === "High" && s.date < "2025-02-22" && s.date >= "2024-12-24")
+      .filter(
+        (s) =>
+          s.kpi_impacted === "Quota Compliance Risk" &&
+          s.direction === "Risk-up" &&
+          s.confidence === "High" &&
+          s.date < "2025-02-22" &&
+          s.date >= "2024-12-24",
+      )
       .sort((a, b) => a.date.localeCompare(b.date))[0];
-    expect(r.leadDays).toBe(early ? Math.round((toMs("2025-02-22") - toMs(early.date)) / 86_400_000) : null);
+    expect(r.leadDays).toBe(
+      early ? Math.round((toMs("2025-02-22") - toMs(early.date)) / 86_400_000) : null,
+    );
   });
   it("builds the summary from the rows", () => {
     const rows = leadRows(signals);
@@ -54,6 +75,10 @@ describe("view in the URL", () => {
     expect(parseView(s)).toEqual({ from: "2025-09-01", to: "2025-11-15", bp: 3 });
   });
   it("ignores bad values", () => {
-    expect(parseView("?from=2025-11-15&to=2025-09-01&bp=9")).toEqual({ from: null, to: null, bp: null });
+    expect(parseView("?from=2025-11-15&to=2025-09-01&bp=9")).toEqual({
+      from: null,
+      to: null,
+      bp: null,
+    });
   });
 });

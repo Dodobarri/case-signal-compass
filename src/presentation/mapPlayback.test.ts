@@ -1,18 +1,33 @@
 import { describe, expect, it } from "vitest";
-import { dashboardAt, demoGeography, demoSignals, mapTiming, nodesEnd, playbackAt, poolsEnd, pulsesEnd, routeEnd } from "./mapPlayback";
+import {
+  dashboardAt,
+  demoGeography,
+  demoSignals,
+  mapTiming,
+  nodesEnd,
+  playbackAt,
+  poolsEnd,
+  pulsesEnd,
+  routeEnd,
+} from "./mapPlayback";
 
 describe("presentation map playback", () => {
   it("uses exactly twelve latest eligible snapshot events in chronological order", () => {
     expect(demoSignals).toHaveLength(12);
     expect(demoSignals[0]?.date).toBe("2025-05-05");
     expect(demoSignals[11]?.date).toBe("2026-01-29");
-    expect(demoSignals.map((signal) => signal.date)).toEqual(demoSignals.map((signal) => signal.date).sort());
+    expect(demoSignals.map((signal) => signal.date)).toEqual(
+      demoSignals.map((signal) => signal.date).sort(),
+    );
   });
 
   it("draws the DRC route in the specified leg order before fading other pools", () => {
     const route = demoGeography.routes.find((item) => item.pool === "DRC hydroxide");
     expect(route?.legs.map((leg) => [leg.from, leg.to])).toEqual([
-      ["kolwezi", "kasumbalesa"], ["kasumbalesa", "durban"], ["durban", "huayou"], ["huayou", "eu_cam"],
+      ["kolwezi", "kasumbalesa"],
+      ["kasumbalesa", "durban"],
+      ["durban", "huayou"],
+      ["huayou", "eu_cam"],
     ]);
     expect(playbackAt(mapTiming.leg).drcLegs).toBe(1);
     expect(playbackAt(routeEnd).indonesianOpacity).toBe(0);

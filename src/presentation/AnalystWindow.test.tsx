@@ -8,14 +8,21 @@ let enterViewport: () => void;
 
 beforeEach(() => {
   vi.useFakeTimers();
-  vi.stubGlobal("IntersectionObserver", class {
-    constructor(callback: IntersectionObserverCallback) {
-      enterViewport = () => callback([{ isIntersecting: true } as IntersectionObserverEntry], this as unknown as IntersectionObserver);
-    }
-    observe() {}
-    disconnect() {}
-    unobserve() {}
-  });
+  vi.stubGlobal(
+    "IntersectionObserver",
+    class {
+      constructor(callback: IntersectionObserverCallback) {
+        enterViewport = () =>
+          callback(
+            [{ isIntersecting: true } as IntersectionObserverEntry],
+            this as unknown as IntersectionObserver,
+          );
+      }
+      observe() {}
+      disconnect() {}
+      unobserve() {}
+    },
+  );
 });
 
 afterEach(() => {
@@ -37,13 +44,17 @@ describe("scripted analyst playback", () => {
     expect(screen.queryByRole("button")).toBeNull();
     act(() => enterViewport());
     act(() => vi.advanceTimersByTime(600));
-    const length = "We are a downstream buyer of cobalt chemicals. Since the DRC introduced the ARECOMS export quota regime (96,600 t/year cap for 2026-2027), we need to know where we buy and where we go: map the chain from mine to plant, flag the highest-risk signals of the last twelve months, tell us which corridors and refiners are most exposed, and show us which scenario we are drifting toward, quota tightening, quota stability with Indonesian recovery, or escalation, with the triggers we should watch and the chain moves we should make now.".length;
+    const length =
+      "We are a downstream buyer of cobalt chemicals. Since the DRC introduced the ARECOMS export quota regime (96,600 t/year cap for 2026-2027), we need to know where we buy and where we go: map the chain from mine to plant, flag the highest-risk signals of the last twelve months, tell us which corridors and refiners are most exposed, and show us which scenario we are drifting toward, quota tightening, quota stability with Indonesian recovery, or escalation, with the triggers we should watch and the chain moves we should make now."
+        .length;
     for (let index = 0; index < length - 1; index += 1) {
       act(() => vi.advanceTimersByTime(32));
     }
     expect(screen.queryByRole("button")).toBeNull();
     act(() => vi.advanceTimersByTime(32));
-    expect(screen.getByRole("button", { name: "Run analysis" }).hasAttribute("disabled")).toBe(false);
+    expect(screen.getByRole("button", { name: "Run analysis" }).hasAttribute("disabled")).toBe(
+      false,
+    );
   });
 
   it("checks five items at 1200 milliseconds each and enters the map phase after six seconds", () => {

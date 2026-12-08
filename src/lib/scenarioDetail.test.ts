@@ -21,7 +21,10 @@ describe("scenario detail", () => {
   });
   it("estimates decide-by only when every switch action has a lead time", () => {
     expect(decideBy(esc, "2026-06-01")).toBeNull();
-    const withLead: ScenarioModel = { ...esc, actions: esc.actions.map((a, i) => ({ ...a, leadTimeWeeks: i + 1 })) };
+    const withLead: ScenarioModel = {
+      ...esc,
+      actions: esc.actions.map((a, i) => ({ ...a, leadTimeWeeks: i + 1 })),
+    };
     expect(decideBy(withLead, "2026-06-01")).toEqual({ date: "2026-05-04", estimated: true });
   });
 });

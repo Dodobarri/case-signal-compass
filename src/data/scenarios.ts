@@ -17,7 +17,10 @@ export interface Trigger {
   lastUpdated: string | null;
 }
 
-export interface ChainShare { node: string; share: number | null }
+export interface ChainShare {
+  node: string;
+  share: number | null;
+}
 
 export interface Action {
   label: string;
@@ -52,8 +55,19 @@ export function kpiTriggerText(kpi: string): string {
 }
 
 type TriggerSpec = Omit<Trigger, "label" | "currentValue" | "lastUpdated">;
-const trigger = (t: TriggerSpec): Trigger => ({ ...t, label: kpiTriggerText(t.kpi), currentValue: null, lastUpdated: null });
-const action = (label: string, kind: Action["kind"]): Action => ({ label, kind, leadTimeWeeks: null, owner: null, reversible: null });
+const trigger = (t: TriggerSpec): Trigger => ({
+  ...t,
+  label: kpiTriggerText(t.kpi),
+  currentValue: null,
+  lastUpdated: null,
+});
+const action = (label: string, kind: Action["kind"]): Action => ({
+  label,
+  kind,
+  leadTimeWeeks: null,
+  owner: null,
+  reversible: null,
+});
 const pools = (...nodes: string[]): ChainShare[] => nodes.map((node) => ({ node, share: null }));
 
 export const SIGNALS_AS_OF = "29 January 2026";
@@ -65,9 +79,18 @@ export const scenarioModels: ScenarioModel[] = [
     stage: "stability",
     stageOrder: 1,
     posture: "Rebuild spot buying",
-    condition: "The quota system runs predictably while Indonesian MHP supply keeps growing and hydroxide payables ease from about 100% toward historical levels",
+    condition:
+      "The quota system runs predictably while Indonesian MHP supply keeps growing and hydroxide payables ease from about 100% toward historical levels",
     triggers: [
-      trigger({ id: "payable-share", kpi: "Price Transmission Lag", metric: "Hydroxide payable share of metal price", operator: "<", threshold: 80, unit: "%", window: "full quarter" }),
+      trigger({
+        id: "payable-share",
+        kpi: "Price Transmission Lag",
+        metric: "Hydroxide payable share of metal price",
+        operator: "<",
+        threshold: 80,
+        unit: "%",
+        window: "full quarter",
+      }),
     ],
     status: "dormant",
     statusSince: null,
@@ -103,10 +126,27 @@ export const scenarioModels: ScenarioModel[] = [
     stage: "tightening",
     stageOrder: 3,
     posture: "Prepare to switch",
-    condition: "The DRC keeps the ARECOMS quota regime (96,600 t/yr) and tightens enforcement: revocation warnings, shorter payment windows and quota backlogs persist into 2026",
+    condition:
+      "The DRC keeps the ARECOMS quota regime (96,600 t/yr) and tightens enforcement: revocation warnings, shorter payment windows and quota backlogs persist into 2026",
     triggers: [
-      trigger({ id: "quarterly-allocation", kpi: "Quota Compliance Risk", metric: "Quarterly quota allocation", operator: "<", threshold: 24150, unit: "t", window: "quarter" }),
-      trigger({ id: "mhp-stall", kpi: "Alternative Supply Readiness", metric: "Consecutive quarters of stalled Indonesian MHP output", operator: ">=", threshold: 2, unit: "quarters", window: "2 consecutive quarters" }),
+      trigger({
+        id: "quarterly-allocation",
+        kpi: "Quota Compliance Risk",
+        metric: "Quarterly quota allocation",
+        operator: "<",
+        threshold: 24150,
+        unit: "t",
+        window: "quarter",
+      }),
+      trigger({
+        id: "mhp-stall",
+        kpi: "Alternative Supply Readiness",
+        metric: "Consecutive quarters of stalled Indonesian MHP output",
+        operator: ">=",
+        threshold: 2,
+        unit: "quarters",
+        window: "2 consecutive quarters",
+      }),
     ],
     status: "dormant",
     statusSince: null,
@@ -127,10 +167,27 @@ export const scenarioModels: ScenarioModel[] = [
     stage: "escalation",
     stageOrder: 4,
     posture: "Switch now",
-    condition: "A new export suspension, a protracted blockade on the Kasumbalesa-Kolwezi axis or renewed large-scale Lualaba unrest stops export logistics for weeks",
+    condition:
+      "A new export suspension, a protracted blockade on the Kasumbalesa-Kolwezi axis or renewed large-scale Lualaba unrest stops export logistics for weeks",
     triggers: [
-      trigger({ id: "corridor-blockade", kpi: "Corridor Exposure Index", metric: "Corridor blockade duration", operator: ">", threshold: 7, unit: "days", window: "7 days" }),
-      trigger({ id: "export-suspension", kpi: "Quota Compliance Risk", metric: "New DRC export suspension", operator: null, threshold: null, unit: null, window: null }),
+      trigger({
+        id: "corridor-blockade",
+        kpi: "Corridor Exposure Index",
+        metric: "Corridor blockade duration",
+        operator: ">",
+        threshold: 7,
+        unit: "days",
+        window: "7 days",
+      }),
+      trigger({
+        id: "export-suspension",
+        kpi: "Quota Compliance Risk",
+        metric: "New DRC export suspension",
+        operator: null,
+        threshold: null,
+        unit: null,
+        window: null,
+      }),
     ],
     status: "dormant",
     statusSince: null,
@@ -151,7 +208,9 @@ export const ladder = [...scenarioModels].sort((a, b) => a.stageOrder - b.stageO
 
 /** Highest fired stage, otherwise Baseline. */
 export function currentStage(list: ScenarioModel[] = ladder): ScenarioModel {
-  const fired = list.filter((s) => s.status === "fired").sort((a, b) => b.stageOrder - a.stageOrder)[0];
+  const fired = list
+    .filter((s) => s.status === "fired")
+    .sort((a, b) => b.stageOrder - a.stageOrder)[0];
   return fired ?? list.find((s) => s.stage === "baseline")!;
 }
 

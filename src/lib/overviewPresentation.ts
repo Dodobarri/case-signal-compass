@@ -1,9 +1,10 @@
 import type { Signal } from "@/data/caseData";
 
 export function filterMapSignals(list: Signal[], direction: string, confidence: string) {
-  return list.filter((signal) =>
-    (direction === "all" || signal.direction === direction) &&
-    (confidence === "all" || signal.confidence === confidence),
+  return list.filter(
+    (signal) =>
+      (direction === "all" || signal.direction === direction) &&
+      (confidence === "all" || signal.confidence === confidence),
   );
 }
 

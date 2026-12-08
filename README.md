@@ -1,29 +1,42 @@
-# Welcome to your Lovable project
+# Case Signal Compass
 
-This project was built with [Lovable](https://lovable.dev).
+Early-warning intelligence dashboard for critical mineral supply chains. A static,
+source-linked case file for the cobalt value chain under the DRC ARECOMS quota regime:
+92 signals (data as of 29 January 2026), six KPIs, a four-stage scenario ladder, and a
+backtest of price action against breaking points.
 
-## Build with Lovable
+Visiting `/` shows a scripted product demo; the dashboard lives at `/#dashboard` (or any
+tab hash: `#overview`, `#signals`, `#scenarios`, `#backtest`).
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Stack
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- TanStack Start (file-based routing, SSR) + React 19 + TypeScript
+- Tailwind CSS v4, shadcn-style UI components (Radix primitives)
+- Leaflet/react-leaflet maps, d3 for the backtest chart
+- Vitest + Testing Library for tests
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requires Node.js 24+ and npm (bun also works, `bun.lock` is committed).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+npm install
+npm run dev        # vite dev server
+npm test           # vitest run
+npm run lint       # eslint
+npx tsc --noEmit   # typecheck
+npm run build      # production build (nitro, node-server preset) into .output
+npm run preview    # serve the production build
 ```
 
-## Built with
+## Configuration
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+- `VITE_CARTO_KEY` (optional): CARTO basemap API key appended to the map tile URL.
+  The public CARTO basemaps work without a key at low volume.
+
+## Data
+
+All content is static and frozen in `src/data/caseData.json` (signals, KPIs, scenarios,
+prices, chain map) and `src/data/geoMap.json`. There is no backend, database, or login.
+The backtest price series is a handful of quoted points with linear interpolation in
+between; replace it with a licensed weekly series before relying on the estimates.

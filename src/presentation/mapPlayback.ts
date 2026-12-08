@@ -19,16 +19,24 @@ export const pulsesEnd = nodesEnd + demoSignals.length * mapTiming.signal;
 export const dashboardAt = pulsesEnd + mapTiming.pause;
 
 export function playbackAt(elapsed: number) {
-  const signalIndex = elapsed >= nodesEnd && elapsed < pulsesEnd
-    ? Math.floor((elapsed - nodesEnd) / mapTiming.signal) : -1;
+  const signalIndex =
+    elapsed >= nodesEnd && elapsed < pulsesEnd
+      ? Math.floor((elapsed - nodesEnd) / mapTiming.signal)
+      : -1;
   const signal = demoSignals[signalIndex];
   // The corpus has stages, not geographic keys: pulse a representative stage node.
-  const pulseNode = signal ? demoGeography.nodes.find((node) => node.stage.toLowerCase() === signal.node.toLowerCase())?.id : undefined;
+  const pulseNode = signal
+    ? demoGeography.nodes.find((node) => node.stage.toLowerCase() === signal.node.toLowerCase())?.id
+    : undefined;
   return {
     drcLegs: Math.min(4, Math.max(0, elapsed / mapTiming.leg)),
     indonesianOpacity: Math.min(1, Math.max(0, (elapsed - routeEnd) / mapTiming.pool)),
-    recycledOpacity: Math.min(1, Math.max(0, (elapsed - routeEnd - mapTiming.pool) / mapTiming.pool)),
-    stages: elapsed < poolsEnd ? 0 : Math.min(4, 1 + Math.floor((elapsed - poolsEnd) / mapTiming.stage)),
+    recycledOpacity: Math.min(
+      1,
+      Math.max(0, (elapsed - routeEnd - mapTiming.pool) / mapTiming.pool),
+    ),
+    stages:
+      elapsed < poolsEnd ? 0 : Math.min(4, 1 + Math.floor((elapsed - poolsEnd) / mapTiming.stage)),
     signalIndex,
     pulseNode,
     dashboard: elapsed >= dashboardAt,

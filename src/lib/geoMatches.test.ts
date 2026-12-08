@@ -24,10 +24,11 @@ describe("map signal matching", () => {
       for (const confidence of ["all", "High", "Medium", "Estimate"]) {
         const list = filterMapSignals(signals, direction, confidence);
         for (const node of geoMap.nodes) {
-          const expected = signals.filter((signal) =>
-            signal.node.toLowerCase() === node.stage.toLowerCase() &&
-            (direction === "all" || signal.direction === direction) &&
-            (confidence === "all" || signal.confidence === confidence),
+          const expected = signals.filter(
+            (signal) =>
+              signal.node.toLowerCase() === node.stage.toLowerCase() &&
+              (direction === "all" || signal.direction === direction) &&
+              (confidence === "all" || signal.confidence === confidence),
           );
           expect(geoMatches(node, list)).toEqual(expected);
           expect(stageSummary(list, node.stage)).toEqual({
@@ -39,7 +40,11 @@ describe("map signal matching", () => {
     }
   });
   it("returns zero matches for a direction-confidence combination with no eligible signals", () => {
-    const list = filterMapSignals(signals.map((signal) => ({ ...signal, direction: "Risk-down", confidence: "Medium" })), "Risk-up", "High");
+    const list = filterMapSignals(
+      signals.map((signal) => ({ ...signal, direction: "Risk-down", confidence: "Medium" })),
+      "Risk-up",
+      "High",
+    );
     expect(list).toEqual([]);
     for (const node of geoMap.nodes) {
       expect(geoMatches(node, list)).toEqual([]);
@@ -51,7 +56,9 @@ describe("map signal matching", () => {
       const matches = geoMatches(node);
       expect(matches.length).toBe(stageSummary(signals, node.stage).count);
       expect(matches.length).toBeGreaterThan(0);
-      expect(matches.every((signal) => signal.node.toLowerCase() === node.stage.toLowerCase())).toBe(true);
+      expect(
+        matches.every((signal) => signal.node.toLowerCase() === node.stage.toLowerCase()),
+      ).toBe(true);
     }
   });
   it("matches mixed-case stages without requiring missing country fields", () => {
