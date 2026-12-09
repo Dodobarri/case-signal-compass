@@ -6,7 +6,7 @@
     "vitest.config.ts",
     "cloudflare.config.ts",
     "eslint.config.js",
-    "worker-configuration.d.ts"
+    ".cloudflare/types"
   ],
   "compilerOptions": {
     "target": "ES2022",

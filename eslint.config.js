@@ -7,7 +7,7 @@ import tseslint from "typescript-eslint";
 
 export default tseslint.config(
   {
-    ignores: ["dist", ".output", ".vinxi", ".cloudflare", ".wrangler", "worker-configuration.d.ts"],
+    ignores: ["dist", ".output", ".vinxi", ".cloudflare", ".wrangler"],
   },
   {
     extends: [js.configs.recommended, ...tseslint.configs.recommended],

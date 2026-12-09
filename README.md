@@ -40,23 +40,20 @@ npm run preview    # serve the production build locally in workerd
 
 ## Cloudflare deployment
 
-Config lives in `cloudflare.config.ts` (read by `@cloudflare/vite-plugin` v2; `entrypoint` is
-`src/server.ts`, the SSR error wrapper with structured JSON logging) and `wrangler.jsonc` (read
-by `wrangler` CLI and pointed at the build output). Both files enable Workers Logs and Traces
-observability with query-string redaction and must stay in sync.
+Config lives in `cloudflare.config.ts` (read by `@cloudflare/vite-plugin` v2 and the `cf` CLI;
+`entrypoint` is `src/server.ts`, the SSR error wrapper with structured JSON logging). Workers
+Logs and Traces observability with query-string redaction are enabled in `cloudflare.config.ts`.
 
 ```sh
 npm run build              # emits the Worker bundle + assets to .cloudflare/output/v1
-npx wrangler deploy        # deploy to your Cloudflare account (requires `npx wrangler login`)
+npx cf deploy --prebuilt   # deploy the built output to Cloudflare
 # or in one step:
 npm run deploy
-# regenerate Worker binding/runtime types after changing wrangler.jsonc:
+# regenerate Worker binding/runtime types into .cloudflare/types/:
 npm run cf-typegen
 ```
 
-Note: `@cloudflare/vite-plugin` v2 emits Build Output v1 (`.cloudflare/output/v1`), so deploy
-with `cf deploy` (`cf` CLI `>= 1.0.0`) or `npm run deploy` (`wrangler deploy`). `npm run preview`
-runs the built Worker locally in `workerd`, matching production behavior.
+`npm run preview` runs the built Worker locally in `workerd`, matching production behavior.
 
 ## Configuration
 
