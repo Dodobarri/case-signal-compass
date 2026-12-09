@@ -26,7 +26,7 @@ production ingestion ladder.
 
 ## Development
 
-Requires Node.js 24+ and npm (bun also works, `bun.lock` is committed).
+Requires Node.js 24+ and npm (`package-lock.json` is committed).
 
 ```sh
 npm install
@@ -55,9 +55,8 @@ npm run cf-typegen
 ```
 
 Note: `@cloudflare/vite-plugin` v2 emits Build Output v1 (`.cloudflare/output/v1`), so deploy
-with `wrangler` (`npm run deploy`) or upgrade the global `cf` CLI to `>= 1.0.0` (`cf v0.15.0`
-looks for `.cloudflare/output/v0/config.json`). `npm run preview` runs the built Worker locally in
-`workerd`, matching production behavior.
+with `cf deploy` (`cf` CLI `>= 1.0.0`) or `npm run deploy` (`wrangler deploy`). `npm run preview`
+runs the built Worker locally in `workerd`, matching production behavior.
 
 ## Configuration
 

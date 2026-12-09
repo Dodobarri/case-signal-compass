@@ -1,8 +1,9 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "case-signal-compass",
+  "name": "corridor-sciences-po-ai-hackathon",
   "compatibility_date": "2026-12-09",
   "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
   // The @cloudflare/vite-plugin emits the deployable Worker into .cloudflare/output
   // on `npm run build`; point wrangler at that build output.
   "main": ".cloudflare/output/v1/workers/default/bundle/index.js",
