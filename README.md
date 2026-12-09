@@ -13,9 +13,8 @@ production ingestion ladder.
 
 ## Team
 
-- **Edoardo Barca** — Team Lead; domain ontology, signal taxonomy, KPI trigger logic and escalation architecture.
-- **Yury Koloskov** (Sciences Po) — Economic research and technical brainstorming.
-- **Aruna Rajeev** (Sciences Po) — Visuals and communications.
+- **Edoardo Barca**, Sciences Po Lille & Sapienza Univiversity of Rome
+- **Yury Koloskov** & **Aruna Rajeev**, Sciences Po PSIA
 
 ## Stack
 
