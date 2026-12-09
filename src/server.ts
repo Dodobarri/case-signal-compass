@@ -1,10 +1,10 @@
 import "./lib/error-capture";
 
-import { consumeLastCapturedError } from "./lib/error-capture";
+import { consumeLastCapturedError, describeError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 
 type ServerEntry = {
-  fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
+  fetch: (request: Request, env: Env, ctx: ExecutionContext) => Promise<Response> | Response;
 };
 
 let serverEntryPromise: Promise<ServerEntry> | undefined;
@@ -18,21 +18,47 @@ async function getServerEntry(): Promise<ServerEntry> {
   return serverEntryPromise;
 }
 
+function safePathname(request: Request): string {
+  try {
+    return new URL(request.url).pathname;
+  } catch {
+    return "/";
+  }
+}
+
+function logJson(level: "info" | "error", payload: Record<string, unknown>): void {
+  const line = JSON.stringify({ level, ...payload });
+  if (level === "error") console.error(line);
+  else console.log(line);
+}
+
 // h3 swallows in-handler throws into a normal 500 Response with body
 // {"unhandled":true,"message":"HTTPError"} — try/catch alone never fires for those.
-async function normalizeCatastrophicSsrResponse(response: Response): Promise<Response> {
-  if (response.status < 500) return response;
+async function normalizeCatastrophicSsrResponse(
+  response: Response,
+  meta: { method: string; path: string; durationMs: number },
+): Promise<{ response: Response; normalized: boolean }> {
+  if (response.status < 500) return { response, normalized: false };
   const contentType = response.headers.get("content-type") ?? "";
-  if (!contentType.includes("application/json")) return response;
+  if (!contentType.includes("application/json")) return { response, normalized: false };
 
   const body = await response.clone().text();
-  if (!isH3SwallowedErrorBody(body)) return response;
+  if (!isH3SwallowedErrorBody(body)) return { response, normalized: false };
 
-  console.error(consumeLastCapturedError() ?? new Error(`h3 swallowed SSR error: ${body}`));
-  return new Response(renderErrorPage(), {
+  const captured = consumeLastCapturedError() ?? new Error(`h3 swallowed SSR error: ${body}`);
+  logJson("error", {
+    event: "ssr_swallowed_error",
+    ...meta,
     status: 500,
-    headers: { "content-type": "text/html; charset=utf-8" },
+    error: describeError(captured),
   });
+  return {
+    response: new Response(renderErrorPage(), {
+      status: 500,
+      headers: { "content-type": "text/html; charset=utf-8" },
+    }),
+    normalized: true,
+  };
 }
 
 function isH3SwallowedErrorBody(body: string): boolean {
@@ -48,17 +74,45 @@ function isH3SwallowedErrorBody(body: string): boolean {
 // CompressionStream) or set content-encoding here or in a server route: the body gets encoded
 // twice and renders garbled.
 export default {
-  async fetch(request: Request, env: unknown, ctx: unknown) {
+  async fetch(request, env, ctx) {
+    const startedAt = Date.now();
+    const method = request.method;
+    const path = safePathname(request);
+
     try {
       const handler = await getServerEntry();
-      const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      const rawResponse = await handler.fetch(request, env, ctx);
+      const durationMs = Date.now() - startedAt;
+      const { response, normalized } = await normalizeCatastrophicSsrResponse(rawResponse, {
+        method,
+        path,
+        durationMs,
+      });
+
+      if (!normalized) {
+        logJson(response.status >= 500 ? "error" : "info", {
+          event: "ssr_request",
+          method,
+          path,
+          status: response.status,
+          durationMs,
+        });
+      }
+
+      return response;
     } catch (error) {
-      console.error(error);
+      logJson("error", {
+        event: "ssr_unhandled_error",
+        method,
+        path,
+        status: 500,
+        durationMs: Date.now() - startedAt,
+        error: describeError(error),
+      });
       return new Response(renderErrorPage(), {
         status: 500,
         headers: { "content-type": "text/html; charset=utf-8" },
       });
     }
   },
-};
+} satisfies ExportedHandler<Env>;

@@ -3,10 +3,9 @@ import { useEffect } from "react";
 import { CircleMarker, MapContainer, Polyline, TileLayer, Tooltip, useMap } from "react-leaflet";
 import { chainStages, demoGeography, demoSignals, playbackAt } from "./mapPlayback";
 
+import { mapAttribution, mapTileUrl } from "@/lib/mapTiles";
+
 const labelledNodes = ["kolwezi", "durban", "huayou", "eu_cam"];
-// Optional CARTO API key via VITE_CARTO_KEY; the public basemaps work without one at low volume.
-const cartoKey = import.meta.env["VITE_CARTO_KEY"] as string | undefined;
-const cartoTileUrl = `https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png${cartoKey ? `?key=${cartoKey}` : ""}`;
 const poolColors: Record<string, string> = {
   "DRC hydroxide": "var(--demo-pool-drc)",
   "Indonesian MHP": "var(--demo-pool-indonesian)",
@@ -48,7 +47,7 @@ export default function DemoWorldMap({
       className="demo-world-map"
     >
       <MapFraming />
-      <TileLayer url={cartoTileUrl} attribution="© OpenStreetMap contributors © CARTO" />
+      <TileLayer url={mapTileUrl("dark_nolabels")} attribution={mapAttribution()} />
       {demoGeography.routes.flatMap((route) =>
         route.legs.map((leg, index) => {
           const from = byId.get(leg.from);

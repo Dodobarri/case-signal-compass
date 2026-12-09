@@ -5,12 +5,7 @@ import { MapContainer, TileLayer, CircleMarker, Polyline, Popup, ZoomControl } f
 import { geoMap, geoMatches, POOL_COLOURS, MULTI_POOL_COLOUR } from "@/data/geoMap";
 import type { Signal } from "@/data/caseData";
 import { stageSummary } from "@/lib/overviewPresentation";
-
-// Optional CARTO API key via VITE_CARTO_KEY; the public basemaps work without one at low volume.
-const cartoTileUrl = (style: string) => {
-  const key = import.meta.env["VITE_CARTO_KEY"] as string | undefined;
-  return `https://{s}.basemaps.cartocdn.com/${style}/{z}/{x}/{y}{r}.png${key ? `?key=${key}` : ""}`;
-};
+import { mapAttribution, mapTileUrl } from "@/lib/mapTiles";
 
 export default function GeoChainMapInner({
   selected,
@@ -35,10 +30,7 @@ export default function GeoChainMapInner({
       dragging
       className="h-[480px] w-full border border-border"
     >
-      <TileLayer
-        url={cartoTileUrl("dark_all")}
-        attribution="© OpenStreetMap contributors © CARTO"
-      />
+      <TileLayer url={mapTileUrl("dark_all")} attribution={mapAttribution()} />
       <ZoomControl position="bottomright" />
       {geoMap.routes.flatMap((r) =>
         r.legs.map((leg, i) => {

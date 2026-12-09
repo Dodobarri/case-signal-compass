@@ -5,8 +5,20 @@ import { defineConfig } from "@cloudflare/config";
 export default defineConfig({
   worker: {
     name: "case-signal-compass",
-    compatibilityDate: "2026-12-08",
+    compatibilityDate: "2026-12-09",
     compatibilityFlags: ["nodejs_compat"],
     entrypoint: "./src/server.ts",
+    observability: {
+      enabled: true,
+      redactQueryString: true,
+      logs: {
+        enabled: true,
+        headSamplingRate: 1,
+      },
+      traces: {
+        enabled: true,
+        headSamplingRate: 0.1,
+      },
+    },
   },
 });
