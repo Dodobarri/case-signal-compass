@@ -1,13 +1,13 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import tsconfigPaths from "vite-tsconfig-paths";
+import { cloudflare } from "@cloudflare/vite-plugin";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
-import { nitro } from "nitro/vite";
 
-export default defineConfig(({ command }) => ({
+export default defineConfig({
   css: { transformer: "lightningcss" },
   resolve: {
+    tsconfigPaths: true,
     alias: { "@": `${process.cwd()}/src` },
     dedupe: [
       "react",
@@ -19,18 +19,20 @@ export default defineConfig(({ command }) => ({
     ],
   },
   plugins: [
-    tsconfigPaths({ projects: ["./tsconfig.json"] }),
     tailwindcss(),
+    // cloudflare() first: it points the ssr environment entry at cloudflare.config.ts's
+    // `entrypoint` (src/server.ts, our SSR error wrapper) as the Worker main module.
+    cloudflare({ viteEnvironment: { name: "ssr" } }),
     tanstackStart({
       importProtection: {
         behavior: "error",
         client: { files: ["**/server/**"], specifiers: ["server-only"] },
       },
-      // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-      server: { entry: "server" },
+      // Prerendering is not compatible with @cloudflare/vite-plugin here: the prerender
+      // fetch runs before the Worker main module is emitted, so it always 404s.
+      // SSR (src/server.ts) handles every request instead.
+      prerender: { enabled: false },
     }),
-    // Build the production server with nitro targeting a plain Node server.
-    ...(command === "build" ? [nitro({ preset: "node-server" })] : []),
     react(),
   ],
-}));
+});

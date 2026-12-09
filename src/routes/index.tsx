@@ -26,15 +26,28 @@ export const Route = createFileRoute("/")({
       { title: "Case Overview — Risk Dashboard" },
       {
         name: "description",
-        content: "Case overview with KPI status, signal feed, scenario tree and backtest.",
+        content:
+          "Case 01 (Cobalt, DRC quota regime): 92 source-linked signals, six KPIs, a four-stage scenario ladder and a price backtest. Early-warning intelligence for critical mineral supply chains.",
       },
-      { property: "og:title", content: "Case Overview — Risk Dashboard" },
+      { property: "og:title", content: "Case Signal Compass — Cobalt under the DRC quota regime" },
       {
         property: "og:description",
-        content: "Case overview with KPI status, signal feed, scenario tree and backtest.",
+        content:
+          "Early-warning intelligence for critical mineral supply chains: source-linked signals, KPI triggers, scenario escalation and backtest.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Case Signal Compass" },
+      { property: "og:image", content: "/og-image.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Case Signal Compass — Cobalt under the DRC quota regime" },
+      {
+        name: "twitter:description",
+        content:
+          "Early-warning intelligence for critical mineral supply chains: source-linked signals, KPI triggers, scenario escalation and backtest.",
+      },
+      { name: "twitter:image", content: "/og-image.png" },
     ],
   }),
   component: Index,

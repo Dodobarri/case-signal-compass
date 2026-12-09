@@ -401,6 +401,18 @@ export function Backtest() {
       <h2 className="font-display text-2xl text-foreground">Backtest</h2>
       <p className="mt-2 text-sm text-muted-foreground">Data as of 29 January 2026</p>
 
+      <div
+        role="note"
+        className="mt-4 border border-status-yellow/40 bg-status-yellow/10 p-3 text-xs leading-relaxed text-foreground"
+      >
+        <span className="font-semibold">Data honesty:</span> the price series behind this chart is 5
+        quoted reference points with linear interpolation between quotes (marked{" "}
+        <span className="font-mono">est.</span>), not a licensed tick series. Replace{" "}
+        <span className="font-mono">priceSeries</span> in{" "}
+        <span className="font-mono">src/data/backtest.ts</span> with a licensed weekly price series
+        before any quantitative reliance on the interpolated values.
+      </div>
+
       <div className="mt-4 max-w-full overflow-x-auto">
         <div className="flex w-max gap-2 pb-1">
           {VIEWS.map((v) => (

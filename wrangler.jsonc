@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "case-signal-compass",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": ["nodejs_compat"],
+  // The @cloudflare/vite-plugin emits the deployable Worker into .cloudflare/output
+  // on `npm run build`; point wrangler at that build output.
+  "main": ".cloudflare/output/v1/workers/default/bundle/index.js",
+  "assets": {
+    "directory": ".cloudflare/output/v1/workers/default/assets",
+    "binding": "ASSETS"
+  },
+  "no_bundle": true
+}
